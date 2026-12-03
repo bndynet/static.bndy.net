@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+  <style>
+    .flow { transform-origin: 32px 32px; animation: flow 1.15s linear infinite; }
+    @keyframes flow { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+  <g class="flow" fill="none" stroke-linecap="round" stroke-width="5">
+    <circle cx="32" cy="32" r="22" stroke="#e7ece8" opacity=".8" />
+    <circle cx="32" cy="32" r="22" stroke="#d03430" stroke-dasharray="18 120" stroke-dashoffset="0" />
+    <circle cx="32" cy="32" r="22" stroke="#6ab24f" stroke-dasharray="12 126" stroke-dashoffset="-47" />
+    <circle cx="32" cy="32" r="22" stroke="#4a7fbc" stroke-dasharray="7 131" stroke-dashoffset="-94" />
+  </g>
+</svg>
